@@ -1,0 +1,9 @@
+[
+  {
+    "key": "uiautomator2",
+    "label": "uiautomator2 (_internal)",
+    "check_path": "_internal/uiautomator2/assets/u2.jar",
+    "url": "https://raw.githubusercontent.com/Hour123111/tool_reg_require/main/uiautomator2.rar",
+    "extract_dir": "_internal"
+  }
+]
