@@ -1,0 +1,12 @@
+{
+  "version": "152.0.7977.76",
+  "parts": [
+    "152.zip.001",
+    "152.zip.002",
+    "152.zip.003",
+    "152.zip.004",
+    "152.zip.005"
+  ],
+  "sha256": "1db2405f2abe7df9adeb0ba0aeeedf0bd571595d48ceae5c4caf6c9d8dda8ffa",
+  "size": 218850447
+}
